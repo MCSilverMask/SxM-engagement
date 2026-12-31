@@ -1,7 +1,8 @@
-const CACHE_NAME = 'engagement-0701-v1';
+const CACHE_NAME = 'engagement-0701-v2';
 const ASSETS = [
   './',
-  './engagement-planner.html',
+  './index.html',
+  './engagement_planner.html',
   './manifest.json',
   './icon-192.png',
   './icon-512.png'
@@ -26,7 +27,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   event.respondWith(
     caches.match(event.request).then((cached) => {
-      return cached || fetch(event.request).catch(() => caches.match('./engagement-planner.html'));
+      return cached || fetch(event.request).catch(() => caches.match('./engagement_planner.html'));
     })
   );
 });
