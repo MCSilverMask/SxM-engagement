@@ -2,7 +2,7 @@
   "name": "The 07.01 Protocol — Engagement Planner",
   "short_name": "07.01 Plan",
   "description": "Week-of-engagement checklist, guest list, and quick vault for January 7, 2027.",
-  "start_url": "./engagement-planner.html",
+  "start_url": "./engagement_planner.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
