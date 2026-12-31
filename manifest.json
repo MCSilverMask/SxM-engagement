@@ -1,0 +1,25 @@
+{
+  "name": "The 07.01 Protocol — Engagement Planner",
+  "short_name": "07.01 Plan",
+  "description": "Week-of-engagement checklist, guest list, and quick vault for January 7, 2027.",
+  "start_url": "./engagement-planner.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFDF9",
+  "theme_color": "#6B3FA0",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

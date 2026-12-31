@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFDF9" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="07.01 Engagement" />
+  <title>The 07.01 Protocol — Silver × Malak</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Tajawal', 'system-ui', 'sans-serif'],
+            display: ['Inter', 'Cairo', 'sans-serif'],
+            arabic: ['Cairo', 'Tajawal', 'sans-serif'],
+          },
+          colors: {
+            ivory: '#FFFDF9',
+            cream: '#F8F3EC',
+            charcoal: '#231F20',
+            royal: {
+              700: '#532F80',
+              600: '#6B3FA0',
+              500: '#7E52B3',
+              200: '#DFD2EE',
+              100: '#F1EAF8',
+            },
+            gold: {
+              champagne: '#E5CA78',
+              warm: '#C59B27',
+              muted: '#9D7A1B',
+              soft: '#FBF5E4',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts: Inter + Cairo/Tajawal for crisp Arabic support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-ivory: #FFFDF9;
+      --bg-cream: #F8F3EC;
+      --gold-warm: #C59B27;
+      --royal-purple: #6B3FA0;
+      --charcoal: #231F20;
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(107, 63, 160, 0.08), transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(197, 155, 39, 0.11), transparent 38%),
+        radial-gradient(circle at 50% 95%, rgba(244, 194, 194, 0.16), transparent 45%);
+      background-attachment: fixed;
+      color: var(--charcoal);
+      font-family: 'Inter', 'Tajawal', sans-serif;
+      overscroll-behavior-y: none;
+    }
+
+    /* Subtle Inline SVG Engagement Pattern Watermark Layer */
+    .svg-watermark-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.48;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220' fill='none'%3E%3Cg stroke-linecap='round' stroke-linejoin='round' stroke-width='1.35'%3E%3C!-- Engagement Ring --%3E%3Ccircle cx='38' cy='46' r='13' stroke='%23C59B27' stroke-opacity='0.34'/%3E%3Cpolygon points='38,24 31,32 45,32' stroke='%236B3FA0' stroke-opacity='0.28'/%3E%3Cline x1='38' y1='24' x2='38' y2='32' stroke='%236B3FA0' stroke-opacity='0.24'/%3E%3C!-- Rose / Flower --%3E%3Cg transform='translate(148, 36)' stroke='%23C77B8D' stroke-opacity='0.32'%3E%3Ccircle cx='0' cy='0' r='5'/%3E%3Cellipse cx='0' cy='-9' rx='4.5' ry='6'/%3E%3Cellipse cx='9' cy='-2' rx='6' ry='4.5'/%3E%3Cellipse cx='-9' cy='-2' rx='6' ry='4.5'/%3E%3Cellipse cx='6' cy='8' rx='4.5' ry='5.5'/%3E%3Cellipse cx='-6' cy='8' rx='4.5' ry='5.5'/%3E%3Cpath d='M0 13 Q2 22 0 29'/%3E%3C/g%3E%3C!-- Music Notes --%3E%3Cg transform='translate(92, 108)' stroke='%236B3FA0' stroke-opacity='0.26'%3E%3Ccircle cx='0' cy='14' r='4'/%3E%3Ccircle cx='16' cy='10' r='4'/%3E%3Cpath d='M4 14 V-2 L20 -6 V10'/%3E%3Cpath d='M4 3 L20 -1'/%3E%3C/g%3E%3C!-- Chocolate Bonbon --%3E%3Cg transform='translate(34, 152)' stroke='%23B88642' stroke-opacity='0.32'%3E%3Cpath d='M2 16 C2 6, 26 6, 26 16 Z'/%3E%3Cpath d='M7 12 Q14 7 21 12'/%3E%3Cline x1='0' y1='16' x2='28' y2='16'/%3E%3C/g%3E%3C!-- Pastry / Croissant --%3E%3Cg transform='translate(154, 148)' stroke='%23C59B27' stroke-opacity='0.34'%3E%3Cpath d='M4 14 C8 0, 26 0, 30 14 C24 18, 22 10, 17 10 C12 10, 10 18, 4 14 Z'/%3E%3Cline x1='11' y1='5' x2='13' y2='12'/%3E%3Cline x1='23' y1='5' x2='21' y2='12'/%3E%3C/g%3E%3C!-- Hearts & Sparkles --%3E%3Cpath d='M104 34 C104 30 98 28 96 32 C94 28 88 30 88 34 C88 40 96 45 96 45 C96 45 104 40 104 34 Z' stroke='%23C77B8D' stroke-opacity='0.28'/%3E%3Cpath d='M196 98 L198 104 L204 106 L198 108 L196 114 L194 108 L188 106 L194 104 Z' stroke='%23C59B27' stroke-opacity='0.35'/%3E%3Cpath d='M22 104 L23.5 108 L27.5 109.5 L23.5 111 L22 115 L20.5 111 L16.5 109.5 L20.5 108 Z' stroke='%236B3FA0' stroke-opacity='0.24'/%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 220px 220px;
+    }
+
+    /* Light Luxury Glassmorphism Cards */
+    .glass-card {
+      background: rgba(255, 253, 249, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(197, 155, 39, 0.22);
+      box-shadow: 0 8px 28px rgba(35, 31, 32, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+
+    .glass-card-active {
+      background: rgba(255, 253, 249, 0.94);
+      border: 1px solid rgba(107, 63, 160, 0.35);
+      box-shadow: 0 12px 32px rgba(107, 63, 160, 0.10), inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+
+    .glass-nav {
+      background: rgba(255, 253, 249, 0.93);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid rgba(197, 155, 39, 0.26);
+      box-shadow: 0 -4px 20px rgba(35, 31, 32, 0.04);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #9D7A1B 0%, #C59B27 50%, #6B3FA0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .gold-button {
+      background: linear-gradient(135deg, #D4AE3E 0%, #C59B27 100%);
+      color: #FFFFFF;
+      box-shadow: 0 4px 16px rgba(197, 155, 39, 0.30);
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .gold-button:active {
+      transform: scale(0.97);
+    }
+
+    .purple-button {
+      background: linear-gradient(135deg, #7E52B3 0%, #6B3FA0 100%);
+      color: #FFFFFF;
+      box-shadow: 0 4px 16px rgba(107, 63, 160, 0.25);
+      transition: transform 0.15s ease;
+    }
+    .purple-button:active {
+      transform: scale(0.97);
+    }
+
+    /* Custom Checkbox */
+    .luxury-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 8px;
+      border: 1.5px solid rgba(197, 155, 39, 0.6);
+      background: #FFFFFF;
+      display: grid;
+      place-content: center;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .luxury-check::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      transform: scale(0);
+      transition: 0.18s transform ease-in-out;
+      background-color: #FFFFFF;
+      clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    }
+    .luxury-check:checked {
+      background: linear-gradient(135deg, #C59B27 0%, #6B3FA0 100%);
+      border-color: #C59B27;
+      box-shadow: 0 2px 10px rgba(197, 155, 39, 0.35);
+    }
+    .luxury-check:checked::before {
+      transform: scale(1);
+    }
+
+    /* Smooth accordion */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+    .accordion-open .accordion-content {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(0.92); }
+    }
+    .pulse-gold {
+      animation: softPulse 2.4s ease-in-out infinite;
+    }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    ::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(197, 155, 39, 0.35);
+      border-radius: 99px;
+    }
+
+    .pb-safe {
+      padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+    }
+    .nav-safe {
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+  </style>
+  <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#6B3FA0">
+<link rel="icon" type="image/png" href="./icon-512.png">
+<link rel="apple-touch-icon" href="./icon-512.png">
+
+</head>
+<body class="min-h-screen antialiased selection:bg-royal-200 selection:text-charcoal relative">
+  <!-- Subtle Inline SVG Background Watermark -->
+  <div class="svg-watermark-bg" aria-hidden="true"></div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 -translate-y-3 transition-all duration-300">
+    <div class="glass-card px-4 py-2.5 rounded-full flex items-center gap-2 border border-gold-warm/40 shadow-lg">
+      <span class="w-2 h-2 rounded-full bg-gold-warm"></span>
+      <span id="toast-msg" class="text-xs font-semibold text-charcoal whitespace-nowrap">Saved</span>
+    </div>
+  </div>
+
+  <!-- Main App Container -->
+  <div class="relative z-10 max-w-lg mx-auto px-4 pt-5 pb-safe">
+
+    <!-- Header / Branding -->
+    <header class="mb-5">
+      <div class="flex items-center justify-between mb-3">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="inline-block w-2 h-2 rounded-full bg-gold-warm pulse-gold"></span>
+            <p class="text-[10px] uppercase tracking-[0.24em] text-royal-600 font-bold">The 07.01 Protocol</p>
+          </div>
+          <h1 class="text-2xl font-extrabold tracking-tight mt-0.5">
+            <span class="gold-gradient-text">Silver × Malak</span>
+          </h1>
+          <p class="text-xs text-stone-500 font-medium">Thursday, January 7, 2027 • 9:00 PM • Jeddah</p>
+        </div>
+
+        <!-- Circular Progress Ring -->
+        <div class="relative w-16 h-16 flex items-center justify-center shrink-0">
+          <svg class="w-16 h-16 -rotate-90" viewBox="0 0 64 64">
+            <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(107, 63, 160, 0.14)" stroke-width="5" />
+            <circle id="progress-ring" cx="32" cy="32" r="26" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="163.36" class="transition-all duration-500 ease-out" />
+            <defs>
+              <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#C59B27" />
+                <stop offset="100%" stop-color="#6B3FA0" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center">
+            <span id="progress-percent" class="text-xs font-extrabold text-royal-700">0%</span>
+            <span id="progress-count" class="text-[9px] text-stone-500 leading-none font-medium">0/0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Countdown Card -->
+      <div class="glass-card rounded-2xl p-4 relative overflow-hidden">
+        <div class="absolute -right-8 -top-8 w-28 h-28 bg-royal-200/40 rounded-full blur-2xl pointer-events-none"></div>
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-[11px] font-bold text-royal-700 uppercase tracking-wider">Countdown to Engagement</span>
+          <span id="countdown-status" class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-gold-soft text-gold-muted border border-gold-warm/35">9:00 PM Target</span>
+        </div>
+        <div class="grid grid-cols-4 gap-2 text-center">
+          <div class="bg-cream rounded-xl py-2.5 px-1 border border-gold-warm/15">
+            <div id="cd-days" class="text-2xl font-extrabold gold-gradient-text leading-none">0</div>
+            <div class="text-[10px] text-stone-500 font-semibold uppercase tracking-wider mt-1">Days</div>
+          </div>
+          <div class="bg-cream rounded-xl py-2.5 px-1 border border-gold-warm/15">
+            <div id="cd-hours" class="text-2xl font-extrabold text-charcoal leading-none">00</div>
+            <div class="text-[10px] text-stone-500 font-semibold uppercase tracking-wider mt-1">Hours</div>
+          </div>
+          <div class="bg-cream rounded-xl py-2.5 px-1 border border-gold-warm/15">
+            <div id="cd-mins" class="text-2xl font-extrabold text-charcoal leading-none">00</div>
+            <div class="text-[10px] text-stone-500 font-semibold uppercase tracking-wider mt-1">Mins</div>
+          </div>
+          <div class="bg-cream rounded-xl py-2.5 px-1 border border-gold-warm/15">
+            <div id="cd-secs" class="text-2xl font-extrabold text-royal-600 leading-none">00</div>
+            <div class="text-[10px] text-stone-500 font-semibold uppercase tracking-wider mt-1">Secs</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TAB 1: TIMELINE -->
+    <main id="tab-timeline" class="tab-panel space-y-3">
+      <div class="flex items-center justify-between px-1 mb-1">
+        <h2 class="text-sm font-bold text-charcoal flex items-center gap-2">
+          <span>Week-of Timeline</span>
+          <span class="text-[10px] font-medium text-stone-500">Dec 31 – Jan 7</span>
+        </h2>
+        <button onclick="toggleAllDays()" id="btn-toggle-days" class="text-[11px] text-royal-700 hover:text-royal-600 font-semibold px-2.5 py-1 rounded-lg bg-royal-100 border border-royal-200">
+          Expand All
+        </button>
+      </div>
+      <div id="days-container" class="space-y-3"></div>
+    </main>
+
+    <!-- TAB 2: GUEST LIST (No boundary banner) -->
+    <main id="tab-guests" class="tab-panel hidden space-y-4">
+      <!-- Guest Summary Stats -->
+      <div class="grid grid-cols-3 gap-2">
+        <div class="glass-card rounded-xl p-3 text-center">
+          <div id="guest-confirmed-count" class="text-xl font-extrabold gold-gradient-text">0</div>
+          <div class="text-[10px] text-stone-500 font-semibold uppercase">Confirmed</div>
+        </div>
+        <div class="glass-card rounded-xl p-3 text-center">
+          <div id="guest-pending-count" class="text-xl font-extrabold text-royal-600">0</div>
+          <div class="text-[10px] text-stone-500 font-semibold uppercase">Pending</div>
+        </div>
+        <div class="glass-card rounded-xl p-3 text-center">
+          <div id="guest-optional-count" class="text-xl font-extrabold text-stone-600">0</div>
+          <div class="text-[10px] text-stone-500 font-semibold uppercase">Optional</div>
+        </div>
+      </div>
+
+      <!-- Ladies Section -->
+      <section class="glass-card rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-sm font-bold text-royal-700">Ladies</h3>
+          <button onclick="openAddGuestModal('ladies')" class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-royal-100 text-royal-700 border border-royal-200">+ Add</button>
+        </div>
+        <div id="guests-ladies" class="space-y-2"></div>
+      </section>
+
+      <!-- Men Section -->
+      <section class="glass-card rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-sm font-bold text-royal-700">Men</h3>
+          <button onclick="openAddGuestModal('men')" class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-royal-100 text-royal-700 border border-royal-200">+ Add</button>
+        </div>
+        <div id="guests-men" class="space-y-2"></div>
+      </section>
+    </main>
+
+    <!-- TAB 3: QUICK VAULT / SPECS -->
+    <main id="tab-vault" class="tab-panel hidden space-y-3.5">
+      <!-- Bouquet Spec Card -->
+      <div class="glass-card rounded-2xl p-4 relative overflow-hidden">
+        <div class="flex items-start justify-between">
+          <div>
+            <span class="text-[10px] uppercase tracking-widest text-rose-600 font-bold">Custom Bouquet Spec</span>
+            <h3 class="text-base font-bold text-charcoal mt-0.5">40 Roses Total</h3>
+          </div>
+          <span class="text-2xl">🌹</span>
+        </div>
+        <div class="mt-3 grid grid-cols-2 gap-2">
+          <div class="bg-cream rounded-xl p-3 border border-rose-200">
+            <div class="text-xl font-extrabold text-rose-600">37</div>
+            <div class="text-xs text-charcoal font-semibold">Red Roses</div>
+            <div class="text-[10px] text-stone-500 mt-0.5">For Malak's age</div>
+          </div>
+          <div class="bg-cream rounded-xl p-3 border border-pink-200">
+            <div class="text-xl font-extrabold text-pink-600">3</div>
+            <div class="text-xs text-charcoal font-semibold">Light Red / Dark Pink</div>
+            <div class="text-[10px] text-stone-500 mt-0.5">Completing the symbolic 40</div>
+          </div>
+        </div>
+        <p class="text-[11px] text-stone-500 mt-2.5">Pre-order Saturday Jan 2 for Thursday afternoon pickup/delivery.</p>
+      </div>
+
+      <!-- Jewelry Spec Card -->
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex items-start justify-between">
+          <div>
+            <span class="text-[10px] uppercase tracking-widest text-gold-muted font-bold">Jewelry & Sweets Spec</span>
+            <h3 class="text-base font-bold text-charcoal mt-0.5">Ring, Locked Gold Bangle & More</h3>
+          </div>
+          <span class="text-2xl">💍</span>
+        </div>
+        <div class="mt-3 space-y-2 text-xs text-charcoal">
+          <div class="flex items-center justify-between bg-cream rounded-xl px-3 py-2.5 border border-gold-warm/15">
+            <span class="font-medium">Engagement Ring</span>
+            <span class="text-gold-muted font-bold">Use Malak's sizing ring</span>
+          </div>
+          <div class="flex items-center justify-between bg-cream rounded-xl px-3 py-2.5 border border-gold-warm/15">
+            <span class="font-medium">Gold Wrist Bangle</span>
+            <span class="text-gold-muted font-bold">Hardened w/ lock</span>
+          </div>
+          <div class="flex items-center justify-between bg-cream rounded-xl px-3 py-2.5 border border-gold-warm/15">
+            <span class="font-medium">Sweets / Chocolates</span>
+            <span class="text-royal-700 font-bold">Handled by Mom</span>
+          </div>
+          <div class="flex items-center justify-between bg-cream rounded-xl px-3 py-2.5 border border-gold-warm/15">
+            <span class="font-medium">Barber Block</span>
+            <span class="text-royal-700 font-bold">2-hour midweek walk-in</span>
+          </div>
+          <div class="flex items-center justify-between bg-cream rounded-xl px-3 py-2.5 border border-gold-warm/15">
+            <span class="font-medium">Dental Check</span>
+            <span class="text-emerald-700 font-bold">Verify insurance coverage</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outfit Option Selector (Persisted) -->
+      <div class="glass-card rounded-2xl p-4">
+        <span class="text-[10px] uppercase tracking-widest text-royal-600 font-bold">Outfit Decision</span>
+        <h3 class="text-sm font-bold text-charcoal mt-0.5 mb-2.5">Thobe & Shemagh Choice</h3>
+        <div class="grid grid-cols-1 gap-2" id="outfit-options"></div>
+      </div>
+
+      <!-- NEW: Add+ Custom Vault Cards Button & Creator directly before Quick Vault Notes -->
+      <div class="space-y-3">
+        <button id="btn-toggle-add-vault" onclick="toggleAddVaultCard()" class="w-full gold-button rounded-xl py-3 text-sm font-bold flex items-center justify-center gap-2">
+          <span class="text-base leading-none">＋</span>
+          <span>Add+</span>
+        </button>
+
+        <!-- Creation Card (hidden until Add+ pressed) -->
+        <div id="add-vault-card-form" class="hidden glass-card-active rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-royal-700">New Vault Card</h3>
+            <button onclick="toggleAddVaultCard(false)" class="text-xs text-stone-500 hover:text-charcoal font-medium">Cancel</button>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold text-stone-600 uppercase tracking-wider mb-1.5">Choose Emoji Icon</label>
+            <div id="emoji-picker-grid" class="grid grid-cols-6 gap-1.5 mb-2"></div>
+            <input id="custom-vault-emoji" type="text" maxlength="4" placeholder="Or type custom emoji..." class="w-full rounded-xl bg-ivory border border-gold-warm/30 focus:border-royal-600 focus:outline-none px-3 py-2 text-sm text-charcoal" />
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold text-stone-600 uppercase tracking-wider mb-1">Title</label>
+            <input id="custom-vault-title" type="text" placeholder="e.g., Florist Location, Ring Price..." class="w-full rounded-xl bg-ivory border border-gold-warm/30 focus:border-royal-600 focus:outline-none px-3 py-2.5 text-sm text-charcoal" />
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold text-stone-600 uppercase tracking-wider mb-1">Text Body</label>
+            <textarea id="custom-vault-body" rows="3" placeholder="Add details, links, reminders, or notes..." class="w-full rounded-xl bg-ivory border border-gold-warm/30 focus:border-royal-600 focus:outline-none p-3 text-sm text-charcoal resize-y"></textarea>
+          </div>
+
+          <div class="flex gap-2 pt-1">
+            <button onclick="toggleAddVaultCard(false)" class="flex-1 py-2.5 rounded-xl text-xs font-semibold bg-cream text-stone-600 border border-stone-200">Cancel</button>
+            <button onclick="saveCustomVaultCard()" class="flex-1 py-2.5 rounded-xl text-xs font-bold purple-button">Save Card</button>
+          </div>
+        </div>
+
+        <!-- Rendered Custom Vault Cards -->
+        <div id="custom-vault-cards-container" class="space-y-2.5"></div>
+      </div>
+
+      <!-- Auto-Saved Quick Vault Notes Pad -->
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-2">
+          <div>
+            <span class="text-[10px] uppercase tracking-widest text-gold-muted font-bold">Quick Vault Notes</span>
+            <h3 class="text-sm font-bold text-charcoal">Prices, Phones & Receipts</h3>
+          </div>
+          <span id="note-saved-indicator" class="text-[10px] font-semibold text-emerald-700">Auto-saved</span>
+        </div>
+        <textarea id="vault-notes" rows="6" placeholder="Paste ring prices, florist phone numbers, tailor receipt details, or mom's sweets shop info here..." class="w-full rounded-xl bg-cream/80 border border-gold-warm/25 focus:border-royal-600 focus:outline-none p-3 text-sm text-charcoal placeholder-stone-400 resize-y leading-relaxed"></textarea>
+      </div>
+    </main>
+
+    <!-- TAB 4: INSTALL / SAVE & BACKUP -->
+    <main id="tab-install" class="tab-panel hidden space-y-3.5">
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-royal-600 to-gold-warm border border-gold-champagne flex items-center justify-center shadow-md shrink-0">
+            <span class="text-lg font-extrabold text-white">07</span>
+          </div>
+          <div>
+            <h2 class="text-base font-bold text-charcoal">07.01 Engagement App</h2>
+            <p class="text-xs text-stone-500">Install on your phone for instant offline access</p>
+          </div>
+        </div>
+
+        <button id="btn-install-pwa" onclick="triggerInstall()" class="w-full gold-button rounded-xl py-3 text-sm font-bold flex items-center justify-center gap-2 mb-2.5">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          <span>Install / Save to Home Screen</span>
+        </button>
+
+        <button onclick="downloadStandaloneHTML()" class="w-full purple-button rounded-xl py-3 text-sm font-semibold flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>Download engagement-planner.html</span>
+        </button>
+      </div>
+
+      <!-- Memory Retention / JSON Backup -->
+      <div class="glass-card rounded-2xl p-4">
+        <span class="text-[10px] uppercase tracking-widest text-gold-muted font-bold">Memory Retention</span>
+        <h3 class="text-sm font-bold text-charcoal mt-0.5">Backup & Restore Data</h3>
+        <p class="text-xs text-stone-500 mt-1 mb-3">All checkboxes, guests, custom vault cards, and notes auto-save to your browser's <code class="text-royal-700 font-semibold">localStorage</code>. Export a JSON snapshot anytime.</p>
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="exportBackupJSON()" class="rounded-xl py-2.5 px-3 text-xs font-bold bg-gold-soft hover:bg-gold-champagne/40 border border-gold-warm/40 text-gold-muted">
+            Export JSON Backup
+          </button>
+          <label class="rounded-xl py-2.5 px-3 text-xs font-bold bg-royal-100 hover:bg-royal-200/70 border border-royal-200 text-royal-700 text-center cursor-pointer">
+            Restore JSON
+            <input type="file" id="import-json-input" accept="application/json" class="hidden" onchange="importBackupJSON(event)" />
+          </label>
+        </div>
+        <button onclick="openResetConfirm()" class="w-full mt-3 py-2 text-[11px] font-medium text-rose-600/80 hover:text-rose-700 transition">
+          Reset planner to original defaults
+        </button>
+      </div>
+
+      <!-- Step-by-Step Phone Guide -->
+      <div class="glass-card rounded-2xl p-4 space-y-3">
+        <h3 class="text-sm font-bold text-charcoal">Add to Home Screen Guide</h3>
+        <div class="bg-cream rounded-xl p-3 border border-gold-warm/20">
+          <p class="text-xs font-bold text-royal-700 mb-1">Android (Chrome)</p>
+          <p class="text-xs text-stone-600 leading-relaxed">Open this file in Chrome, tap the <strong>⋮ menu</strong> at top-right, then select <strong>"Add to Home screen"</strong> or <strong>"Install app"</strong>.</p>
+        </div>
+        <div class="bg-cream rounded-xl p-3 border border-gold-warm/20">
+          <p class="text-xs font-bold text-royal-700 mb-1">iPhone (Safari)</p>
+          <p class="text-xs text-stone-600 leading-relaxed">Tap the <strong>Share</strong> icon (square with arrow up) at the bottom, scroll down, and tap <strong>"Add to Home Screen"</strong>.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="glass-nav fixed bottom-0 left-0 right-0 z-40 nav-safe">
+    <div class="max-w-lg mx-auto grid grid-cols-4 h-16">
+      <button onclick="switchTab('timeline')" data-tab="timeline" class="nav-btn flex flex-col items-center justify-center gap-1 text-royal-600 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <span class="text-[10px] font-bold">Timeline</span>
+      </button>
+      <button onclick="switchTab('guests')" data-tab="guests" class="nav-btn flex flex-col items-center justify-center gap-1 text-stone-400 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <span class="text-[10px] font-bold">Guests</span>
+      </button>
+      <button onclick="switchTab('vault')" data-tab="vault" class="nav-btn flex flex-col items-center justify-center gap-1 text-stone-400 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+        <span class="text-[10px] font-bold">Vault</span>
+      </button>
+      <button onclick="switchTab('install')" data-tab="install" class="nav-btn flex flex-col items-center justify-center gap-1 text-stone-400 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+        <span class="text-[10px] font-bold">Save App</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Modal Overlay: Add Task / Guest / Install / Reset -->
+  <div id="modal-overlay" class="fixed inset-0 bg-charcoal/40 backdrop-blur-sm z-50 hidden items-end sm:items-center justify-center p-4">
+    <div id="modal-box" class="glass-card rounded-2xl w-full max-w-sm p-5 border border-gold-warm/40 shadow-2xl">
+      <!-- Dynamic Content -->
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. PWA MANIFEST & SERVICE WORKER SETUP
+    // =========================================================================
+    const APP_STORAGE_KEY = 'silver_malak_0701_v2';
+    let deferredInstallPrompt = null;
+
+    (function setupPWAManifest() {
+      try {
+        const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#FFFDF9"/><rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="#C59B27" stroke-width="12" stroke-opacity="0.8"/><text x="256" y="295" font-family="Inter, sans-serif" font-size="168" font-weight="800" fill="#6B3FA0" text-anchor="middle">07.01</text><text x="256" y="370" font-family="Inter, sans-serif" font-size="38" letter-spacing="8" fill="#C59B27" text-anchor="middle">PROTOCOL</text></svg>`;
+        const iconUri = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgIcon);
+
+        const manifest = {
+          name: 'The 07.01 Protocol — Silver × Malak',
+          short_name: '07.01 Plan',
+          start_url: './engagement-planner.html',
+          display: 'standalone',
+          background_color: '#FFFDF9',
+          theme_color: '#FFFDF9',
+          icons: [
+            { src: iconUri, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
+            { src: iconUri, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+          ]
+        };
+        const manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
+        const link = document.createElement('link');
+        link.rel = 'manifest';
+        link.href = URL.createObjectURL(manifestBlob);
+        document.head.appendChild(link);
+
+        const appleIcon = document.createElement('link');
+        appleIcon.rel = 'apple-touch-icon';
+        appleIcon.href = iconUri;
+        document.head.appendChild(appleIcon);
+      } catch (err) {
+        console.warn('Manifest setup skipped:', err);
+      }
+    })();
+
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+      const swCode = `
+        self.addEventListener('install', e => self.skipWaiting());
+        self.addEventListener('activate', e => self.clients.claim());
+        self.addEventListener('fetch', e => {});
+      `;
+      const swBlob = new Blob([swCode], { type: 'application/javascript' });
+      navigator.serviceWorker.register(URL.createObjectURL(swBlob)).catch(() => {});
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+
+    // =========================================================================
+    // 2. DEFAULT DATA (Pre-populated Exact Logistics)
+    // =========================================================================
+    const DEFAULT_STATE = {
+      days: [
+        {
+          id: 'thu-dec-31',
+          dateLabel: 'Thu, Dec 31',
+          title: 'Sizing, Invites & Recon',
+          badge: 'Today',
+          open: true,
+          note: 'No cinema tonight — Malak is prepping on her end too.',
+          tasks: [
+            { id: 't1', text: 'Mom & sister jewelry scouting (engagement ring + hard gold wrist bangle with a lock) — review designs they send', tag: 'Jewelry', done: false },
+            { id: 't2', text: 'Grab a sizing ring from Malak (or Friday morning before Asr)', tag: 'Ring', done: false },
+            { id: 't3', text: "Share finalized guest list with mom & confirm Thursday's exact time + sweets/chocolate order", tag: 'Family', done: false },
+            { id: 't4', text: 'Check dental insurance coverage for teeth cleaning', tag: 'Health', done: false }
+          ]
+        },
+        {
+          id: 'fri-jan-1',
+          dateLabel: 'Fri, Jan 1',
+          title: "Fero's Move & Outfit Decision",
+          badge: 'Friday',
+          open: false,
+          note: '',
+          tasks: [
+            { id: 't5', text: "Backup grab for Malak's sizing ring (morning, if not done Thursday)", tag: 'Ring', done: false },
+            { id: 't6', text: 'Outfit decision: work thobe/shemagh ready as baseline; decide Option A (buy new ready-made) or Option B (tailor new if 3–4 day turnaround)', tag: 'Outfit', done: false },
+            { id: 't7', text: 'After Asr Prayer: Help Fero move/arrange his new house (most of the day/evening)', tag: 'Friends', done: false }
+          ]
+        },
+        {
+          id: 'sat-jan-2',
+          dateLabel: 'Sat, Jan 2',
+          title: 'Final Jewelry, Flowers & Dentist',
+          badge: 'Key Day',
+          open: false,
+          note: '',
+          tasks: [
+            { id: 't8', text: "Finalize Engagement Ring & hard gold bangle with a lock (approve mom/sister's picks OR optional backup market tour)", tag: 'Jewelry', done: false },
+            { id: 't9', text: 'Pre-order Custom Bouquet: 37 red roses + 3 light red / dark pink roses (representing ages) for Thursday afternoon pickup/delivery', tag: 'Flowers', done: false },
+            { id: 't10', text: 'Book dentist teeth cleaning (Sun/Mon/Tue) once insurance is confirmed', tag: 'Health', done: false }
+          ]
+        },
+        {
+          id: 'sun-jan-3',
+          dateLabel: 'Sun, Jan 3',
+          title: 'Work & Early-Week Errands',
+          badge: 'Work',
+          open: false,
+          note: '',
+          tasks: [
+            { id: 't11', text: 'HHA workweek: knock out priority tasks early', tag: 'Work', done: false },
+            { id: 't12', text: 'Quick ping to mom to confirm chocolate/sweets spot is locked in for Thursday', tag: 'Family', done: false },
+            { id: 't13', text: 'Dental cleaning (if booked for Sunday)', tag: 'Health', done: false }
+          ]
+        },
+        {
+          id: 'mon-jan-4',
+          dateLabel: 'Mon, Jan 4',
+          title: 'Alignment & Car Prep',
+          badge: 'Prep',
+          open: false,
+          note: '',
+          tasks: [
+            { id: 't14', text: 'Confirm headcount, address & departure time with mom', tag: 'Family', done: false },
+            { id: 't15', text: 'Car wash & interior tidy for Chery Arrizo 6 Pro', tag: 'Car', done: false },
+            { id: 't16', text: 'Dental cleaning (if not done Sunday)', tag: 'Health', done: false }
+          ]
+        },
+        {
+          id: 'tue-jan-5',
+          dateLabel: 'Tue, Jan 5',
+          title: 'Grooming & Gear Prep',
+          badge: 'Style',
+          open: false,
+          note: '',
+          tasks: [
+            { id: 't17', text: 'Barber visit: Turkish barber behind apartment building (midweek quiet walk-in, block 2 hours)', tag: 'Grooming', done: false },
+            { id: 't18', text: 'Thobe check: pick up tailored thobe (if Option B) or steam/inspect chosen thobe & shemagh', tag: 'Outfit', done: false },
+            { id: 't19', text: 'Charge Galaxy Watch 6 & phone, pick fragrance & shoes', tag: 'Style', done: false }
+          ]
+        },
+        {
+          id: 'wed-jan-6',
+          dateLabel: 'Wed, Jan 6',
+          title: 'Zero-Stress Buffer Day',
+          badge: 'Eve',
+          open: false,
+          note: '',
+          tasks: [
+            { id: 't20', text: 'Double-check florist pickup/delivery window for 37 + 3 bouquet', tag: 'Flowers', done: false },
+            { id: 't21', text: 'Confirm with mom that sweets/chocolates are set', tag: 'Family', done: false },
+            { id: 't22', text: 'Backup 2-hour barber slot (if Tuesday got busy)', tag: 'Grooming', done: false },
+            { id: 't23', text: 'Early night: hydrate, tea, low stress, steady heart rate', tag: 'Calm', done: false }
+          ]
+        },
+        {
+          id: 'thu-jan-7',
+          dateLabel: 'Thu, Jan 7',
+          title: 'Engagement Day',
+          badge: '9:00 PM',
+          isBigDay: true,
+          open: true,
+          note: 'Breathe, stay present, and enjoy the milestone at 9:00 PM.',
+          tasks: [
+            { id: 't24', text: 'Pick up the 37 red + 3 light red/dark pink bouquet', tag: 'Flowers', done: false },
+            { id: 't25', text: 'Pack the engagement ring & hard gold locked bangle', tag: 'Jewelry', done: false },
+            { id: 't26', text: 'Head over calm, sharp, and ready to put a ring on it', tag: 'Milestone', done: false }
+          ]
+        }
+      ],
+      guests: {
+        ladies: [
+          { id: 'g1', name: 'Mom', status: 'Confirmed' },
+          { id: 'g2', name: 'Shrouq', status: 'Confirmed' },
+          { id: 'g3', name: 'Najat', status: 'Confirmed' },
+          { id: 'g4', name: 'Khala Huwaidah', status: 'Confirmed' },
+          { id: 'g5', name: 'Hala Ajeeb', status: 'Optional' },
+          { id: 'g6', name: 'Additional Aunt', status: 'Optional' }
+        ],
+        men: [
+          { id: 'g7', name: 'Khali Abbas', status: 'Confirmed' },
+          { id: 'g8', name: 'Haitham (brother-in-law)', status: 'Confirmed' },
+          { id: 'g9', name: 'Anas (brother-in-law)', status: 'Confirmed' },
+          { id: 'g10', name: 'Ibrahim Ajeeb', status: 'Confirmed' },
+          { id: 'g11', name: 'Haitham Banawas', status: 'Optional' }
+        ]
+      },
+      outfitChoice: 'baseline',
+      customVaultCards: [],
+      notes: ''
+    };
+
+    const OUTFIT_CHOICES = [
+      { id: 'baseline', label: 'Baseline (Ready Now)', desc: 'Work thobe & shemagh — pressed & ready' },
+      { id: 'option-a', label: 'Option A: New Ready-Made', desc: 'Buy a brand-new off-the-rack thobe' },
+      { id: 'option-b', label: 'Option B: Tailored New', desc: 'Only if tailor guarantees 3–4 day turnaround' }
+    ];
+
+    const VAULT_EMOJIS = ['💍', '🌹', '🍫', '🎵', '👔', '✨', '📌', '📝', '🚗', '🎁', '👑', '❤️'];
+    let selectedVaultEmoji = '💍';
+
+    let state = loadState();
+    let allExpanded = false;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(APP_STORAGE_KEY) || localStorage.getItem('silver_malak_0701_v1');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.days) && parsed.guests) {
+            if (!Array.isArray(parsed.customVaultCards)) parsed.customVaultCards = [];
+            return parsed;
+          }
+        }
+      } catch (e) {
+        console.warn('Could not read localStorage:', e);
+      }
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+
+    function saveState(msg) {
+      try {
+        localStorage.setItem(APP_STORAGE_KEY, JSON.stringify(state));
+        if (msg) showToast(msg);
+      } catch (e) {
+        showToast('Storage full');
+      }
+      updateProgress();
+    }
+
+    // =========================================================================
+    // 3. COUNTDOWN TIMER (Thursday, January 7, 2027 9:00 PM / 21:00)
+    // =========================================================================
+    const TARGET_DATE = new Date('2027-01-07T21:00:00+03:00').getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = TARGET_DATE - now;
+
+      if (diff <= 0) {
+        document.getElementById('cd-days').textContent = '0';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-mins').textContent = '00';
+        document.getElementById('cd-secs').textContent = '00';
+        document.getElementById('countdown-status').textContent = 'Alf Mabrouk!';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = days;
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+
+    // =========================================================================
+    // 4. PROGRESS & CONFETTI
+    // =========================================================================
+    function updateProgress() {
+      let total = 0;
+      let done = 0;
+      state.days.forEach(d => {
+        d.tasks.forEach(t => {
+          total++;
+          if (t.done) done++;
+        });
+      });
+
+      const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+      const circ = 2 * Math.PI * 26;
+      const offset = circ - (pct / 100) * circ;
+
+      document.getElementById('progress-ring').style.strokeDashoffset = offset;
+      document.getElementById('progress-percent').textContent = `${pct}%`;
+      document.getElementById('progress-count').textContent = `${done}/${total}`;
+    }
+
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      const colors = ['#C59B27', '#E5CA78', '#6B3FA0', '#DFD2EE', '#E11D48', '#F472B6'];
+      const particles = Array.from({ length: 75 }, () => ({
+        x: Math.random() * canvas.width,
+        y: canvas.height * 0.25 + Math.random() * 60,
+        vx: (Math.random() - 0.5) * 9,
+        vy: Math.random() * -11 - 4,
+        size: Math.random() * 7 + 4,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        alpha: 1,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.2
+      }));
+
+      let frames = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.34;
+          p.rot += p.vrot;
+          p.alpha -= 0.012;
+          if (p.alpha <= 0) return;
+          ctx.save();
+          ctx.globalAlpha = p.alpha;
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+          ctx.restore();
+        });
+        frames++;
+        if (frames < 95) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      draw();
+    }
+
+    // =========================================================================
+    // 5. RENDER TIMELINE
+    // =========================================================================
+    function tagStyle(tag) {
+      const map = {
+        Jewelry: 'bg-gold-soft text-gold-muted border-gold-warm/30',
+        Ring: 'bg-gold-soft text-gold-muted border-gold-warm/30',
+        Flowers: 'bg-rose-50 text-rose-700 border-rose-200',
+        Family: 'bg-royal-100 text-royal-700 border-royal-200',
+        Health: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        Outfit: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+        Grooming: 'bg-sky-50 text-sky-700 border-sky-200',
+        Milestone: 'bg-gold-soft text-gold-muted border-gold-warm/50',
+        Calm: 'bg-teal-50 text-teal-700 border-teal-200',
+      };
+      return map[tag] || 'bg-stone-100 text-stone-600 border-stone-200';
+    }
+
+    function renderTimeline() {
+      const container = document.getElementById('days-container');
+      container.innerHTML = state.days.map(day => {
+        const doneCount = day.tasks.filter(t => t.done).length;
+        const totalCount = day.tasks.length;
+        const isComplete = totalCount > 0 && doneCount === totalCount;
+
+        return `
+          <div class="rounded-2xl transition-all duration-300 ${day.open ? 'glass-card-active accordion-open' : 'glass-card'} ${day.isBigDay ? 'ring-1 ring-gold-warm/50' : ''}">
+            <button onclick="toggleDay('${day.id}')" class="w-full px-4 py-3.5 flex items-center justify-between text-left">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex flex-col items-center justify-center shrink-0 ${day.isBigDay ? 'bg-gradient-to-br from-gold-warm to-royal-600 text-white shadow-sm' : isComplete ? 'bg-emerald-100 text-emerald-700 border border-emerald-300' : 'bg-royal-100 text-royal-700 border border-royal-200'}">
+                  <span class="text-[10px] font-bold uppercase leading-none">${day.dateLabel.split(',')[0]}</span>
+                  <span class="text-xs font-extrabold leading-tight">${day.dateLabel.split(' ')[2]}</span>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <span class="text-sm font-bold text-charcoal truncate">${day.title}</span>
+                    ${day.badge ? `<span class="text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded-md font-bold shrink-0 ${day.isBigDay ? 'bg-gold-soft text-gold-muted border border-gold-warm/30' : 'bg-cream text-royal-700 border border-royal-200/70'}">${day.badge}</span>` : ''}
+                  </div>
+                  <p class="text-[11px] text-stone-500 mt-0.5">${doneCount}/${totalCount} completed</p>
+                </div>
+              </div>
+              <svg class="w-4 h-4 text-stone-400 shrink-0 transition-transform duration-300 ${day.open ? 'rotate-180 text-royal-600' : ''}" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+
+            <div class="accordion-content">
+              <div class="accordion-inner px-4 pb-4 space-y-2.5">
+                ${day.note ? `<div class="text-[11px] text-royal-700 font-medium bg-royal-100/70 border border-royal-200 rounded-xl px-3 py-2">${escapeHtml(day.note)}</div>` : ''}
+                ${day.tasks.map(task => `
+                  <label class="flex items-start gap-3 p-2.5 rounded-xl bg-cream/70 border border-gold-warm/15 hover:border-royal-200 transition cursor-pointer">
+                    <input type="checkbox" class="luxury-check mt-0.5" ${task.done ? 'checked' : ''} onchange="toggleTask('${day.id}', '${task.id}', this.checked)" />
+                    <div class="flex-1 min-w-0">
+                      <span class="text-[13px] leading-snug block transition ${task.done ? 'line-through text-stone-400' : 'text-charcoal font-medium'}">${escapeHtml(task.text)}</span>
+                      <span class="inline-block mt-1.5 text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md border ${tagStyle(task.tag)}">${escapeHtml(task.tag)}</span>
+                    </div>
+                  </label>
+                `).join('')}
+
+                <button onclick="openAddTaskModal('${day.id}', '${escapeHtml(day.dateLabel)}')" class="w-full mt-1 py-2 rounded-xl border border-dashed border-gold-warm/45 text-xs font-bold text-gold-muted hover:bg-gold-soft transition flex items-center justify-center gap-1.5">
+                  <span>+ Add Task</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleDay(dayId) {
+      const day = state.days.find(d => d.id === dayId);
+      if (day) {
+        day.open = !day.open;
+        saveState();
+        renderTimeline();
+      }
+    }
+
+    function toggleAllDays() {
+      allExpanded = !allExpanded;
+      state.days.forEach(d => d.open = allExpanded);
+      document.getElementById('btn-toggle-days').textContent = allExpanded ? 'Collapse All' : 'Expand All';
+      saveState();
+      renderTimeline();
+    }
+
+    function toggleTask(dayId, taskId, checked) {
+      const day = state.days.find(d => d.id === dayId);
+      if (!day) return;
+      const task = day.tasks.find(t => t.id === taskId);
+      if (!task) return;
+
+      task.done = checked;
+      saveState(checked ? 'Checked off' : 'Unchecked');
+      renderTimeline();
+
+      const total = state.days.reduce((sum, d) => sum + d.tasks.length, 0);
+      const done = state.days.reduce((sum, d) => sum + d.tasks.filter(t => t.done).length, 0);
+      if (checked && (day.isBigDay || (total > 0 && done === total))) {
+        launchConfetti();
+        if (done === total) showToast('100% Complete — Alf Mabrouk!');
+      }
+    }
+
+    // =========================================================================
+    // 6. RENDER GUEST LIST
+    // =========================================================================
+    const STATUS_CYCLE = ['Confirmed', 'Pending', 'Optional'];
+
+    function statusClasses(status) {
+      if (status === 'Confirmed') return 'bg-emerald-50 text-emerald-700 border-emerald-300';
+      if (status === 'Pending') return 'bg-amber-50 text-amber-700 border-amber-300';
+      return 'bg-royal-100 text-royal-700 border-royal-200';
+    }
+
+    function renderGuests() {
+      let confirmed = 0, pending = 0, optional = 0;
+
+      ['ladies', 'men'].forEach(group => {
+        const container = document.getElementById(`guests-${group}`);
+        container.innerHTML = state.guests[group].map(g => {
+          if (g.status === 'Confirmed') confirmed++;
+          else if (g.status === 'Pending') pending++;
+          else optional++;
+
+          return `
+            <div class="flex items-center justify-between gap-2 bg-cream/80 rounded-xl px-3 py-2.5 border border-gold-warm/15">
+              <span class="text-sm font-semibold text-charcoal truncate">${escapeHtml(g.name)}</span>
+              <button onclick="cycleGuestStatus('${group}', '${g.id}')" class="text-[11px] font-bold px-2.5 py-1 rounded-lg border transition shrink-0 ${statusClasses(g.status)}">
+                ${g.status}
+              </button>
+            </div>
+          `;
+        }).join('');
+      });
+
+      document.getElementById('guest-confirmed-count').textContent = confirmed;
+      document.getElementById('guest-pending-count').textContent = pending;
+      document.getElementById('guest-optional-count').textContent = optional;
+    }
+
+    function cycleGuestStatus(group, id) {
+      const g = state.guests[group].find(x => x.id === id);
+      if (!g) return;
+      const nextIdx = (STATUS_CYCLE.indexOf(g.status) + 1) % STATUS_CYCLE.length;
+      g.status = STATUS_CYCLE[nextIdx];
+      saveState(`${g.name}: ${g.status}`);
+      renderGuests();
+    }
+
+    // =========================================================================
+    // 7. VAULT: OUTFIT, ADD+ CUSTOM CARDS & NOTES
+    // =========================================================================
+    function renderOutfitOptions() {
+      const container = document.getElementById('outfit-options');
+      container.innerHTML = OUTFIT_CHOICES.map(opt => {
+        const active = state.outfitChoice === opt.id;
+        return `
+          <button onclick="selectOutfit('${opt.id}')" class="text-left p-3 rounded-xl border transition ${active ? 'bg-royal-100/80 border-royal-600/50 shadow-sm' : 'bg-cream/70 border-gold-warm/15 hover:border-gold-warm/40'}">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold ${active ? 'text-royal-700' : 'text-charcoal'}">${opt.label}</span>
+              ${active ? '<span class="w-2.5 h-2.5 rounded-full bg-gold-warm"></span>' : ''}
+            </div>
+            <p class="text-[11px] text-stone-500 mt-0.5">${opt.desc}</p>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectOutfit(id) {
+      state.outfitChoice = id;
+      saveState('Outfit selection saved');
+      renderOutfitOptions();
+    }
+
+    function renderEmojiPicker() {
+      const grid = document.getElementById('emoji-picker-grid');
+      if (!grid) return;
+      grid.innerHTML = VAULT_EMOJIS.map(em => {
+        const isSelected = selectedVaultEmoji === em;
+        return `
+          <button type="button" onclick="pickVaultEmoji('${em}')" class="h-10 rounded-xl text-lg flex items-center justify-center border transition ${isSelected ? 'bg-royal-100 border-royal-600 scale-105 shadow-sm' : 'bg-ivory border-stone-200 hover:bg-cream'}">
+            ${em}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function pickVaultEmoji(em) {
+      selectedVaultEmoji = em;
+      document.getElementById('custom-vault-emoji').value = '';
+      renderEmojiPicker();
+    }
+
+    function toggleAddVaultCard(forceState) {
+      const form = document.getElementById('add-vault-card-form');
+      const isHidden = form.classList.contains('hidden');
+      const shouldShow = typeof forceState === 'boolean' ? forceState : isHidden;
+
+      if (shouldShow) {
+        form.classList.remove('hidden');
+        renderEmojiPicker();
+        setTimeout(() => document.getElementById('custom-vault-title')?.focus(), 60);
+      } else {
+        form.classList.add('hidden');
+        document.getElementById('custom-vault-title').value = '';
+        document.getElementById('custom-vault-body').value = '';
+        document.getElementById('custom-vault-emoji').value = '';
+      }
+    }
+
+    function saveCustomVaultCard() {
+      const title = document.getElementById('custom-vault-title').value.trim();
+      const body = document.getElementById('custom-vault-body').value.trim();
+      const customEmoji = document.getElementById('custom-vault-emoji').value.trim();
+      const emoji = customEmoji || selectedVaultEmoji || '📌';
+
+      if (!title && !body) {
+        showToast('Add a title or note first');
+        return;
+      }
+
+      if (!Array.isArray(state.customVaultCards)) state.customVaultCards = [];
+      state.customVaultCards.unshift({
+        id: 'vc-' + Date.now(),
+        emoji,
+        title: title || 'Untitled Note',
+        body
+      });
+
+      saveState('Vault card saved');
+      renderCustomVaultCards();
+      toggleAddVaultCard(false);
+    }
+
+    function deleteCustomVaultCard(id) {
+      state.customVaultCards = (state.customVaultCards || []).filter(c => c.id !== id);
+      saveState('Card removed');
+      renderCustomVaultCards();
+    }
+
+    function renderCustomVaultCards() {
+      const container = document.getElementById('custom-vault-cards-container');
+      const cards = state.customVaultCards || [];
+      if (!cards.length) {
+        container.innerHTML = '';
+        return;
+      }
+      container.innerHTML = cards.map(c => `
+        <div class="glass-card rounded-2xl p-4 relative group">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gold-soft border border-gold-warm/30 flex items-center justify-center text-xl shrink-0">
+              ${escapeHtml(c.emoji)}
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="text-sm font-bold text-charcoal leading-snug">${escapeHtml(c.title)}</h4>
+                <button onclick="deleteCustomVaultCard('${c.id}')" aria-label="Delete card" class="text-stone-400 hover:text-rose-600 p-1 -mt-1 -mr-1 rounded-lg transition shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+              </div>
+              ${c.body ? `<p class="text-xs text-stone-600 mt-1 whitespace-pre-wrap leading-relaxed">${escapeHtml(c.body)}</p>` : ''}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    let noteTimeout = null;
+    function setupNotesPad() {
+      const ta = document.getElementById('vault-notes');
+      const indicator = document.getElementById('note-saved-indicator');
+      ta.value = state.notes || '';
+      ta.addEventListener('input', () => {
+        indicator.textContent = 'Saving...';
+        clearTimeout(noteTimeout);
+        noteTimeout = setTimeout(() => {
+          state.notes = ta.value;
+          saveState();
+          indicator.textContent = 'Auto-saved';
+        }, 350);
+      });
+    }
+
+    // =========================================================================
+    // 8. MODALS (Add Task / Add Guest / Reset Confirm)
+    // =========================================================================
+    function openModal(html) {
+      const overlay = document.getElementById('modal-overlay');
+      document.getElementById('modal-box').innerHTML = html;
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+    }
+
+    function closeModal() {
+      const overlay = document.getElementById('modal-overlay');
+      overlay.classList.add('hidden');
+      overlay.classList.remove('flex');
+    }
+
+    document.getElementById('modal-overlay').addEventListener('click', (e) => {
+      if (e.target.id === 'modal-overlay') closeModal();
+    });
+
+    function openAddTaskModal(dayId, label) {
+      openModal(`
+        <h3 class="text-base font-bold text-royal-700 mb-1">Add Task — ${label}</h3>
+        <p class="text-xs text-stone-500 mb-3">Saved automatically to your phone browser.</p>
+        <input id="new-task-input" type="text" placeholder="Task description..." class="w-full rounded-xl bg-cream border border-gold-warm/30 focus:border-royal-600 focus:outline-none px-3 py-2.5 text-sm text-charcoal mb-2.5" />
+        <select id="new-task-tag" class="w-full rounded-xl bg-cream border border-gold-warm/30 focus:border-royal-600 focus:outline-none px-3 py-2.5 text-sm text-charcoal mb-4">
+          <option value="Custom">Custom</option>
+          <option value="Jewelry">Jewelry</option>
+          <option value="Flowers">Flowers</option>
+          <option value="Family">Family</option>
+          <option value="Outfit">Outfit</option>
+          <option value="Health">Health</option>
+          <option value="Calm">Calm</option>
+        </select>
+        <div class="flex gap-2">
+          <button onclick="closeModal()" class="flex-1 py-2.5 rounded-xl text-xs font-semibold bg-cream text-stone-600 border border-stone-200">Cancel</button>
+          <button onclick="confirmAddTask('${dayId}')" class="flex-1 py-2.5 rounded-xl text-xs font-bold gold-button">Add Task</button>
+        </div>
+      `);
+      setTimeout(() => document.getElementById('new-task-input')?.focus(), 50);
+    }
+
+    function confirmAddTask(dayId) {
+      const text = document.getElementById('new-task-input').value.trim();
+      const tag = document.getElementById('new-task-tag').value;
+      if (!text) return;
+      const day = state.days.find(d => d.id === dayId);
+      if (day) {
+        day.tasks.push({ id: 'c-' + Date.now(), text, tag, done: false });
+        day.open = true;
+        saveState('Task added');
+        renderTimeline();
+      }
+      closeModal();
+    }
+
+    function openAddGuestModal(group) {
+      openModal(`
+        <h3 class="text-base font-bold text-royal-700 mb-1">Add Guest (${group === 'ladies' ? 'Ladies' : 'Men'})</h3>
+        <input id="new-guest-name" type="text" placeholder="Full name..." class="w-full rounded-xl bg-cream border border-gold-warm/30 focus:border-royal-600 focus:outline-none px-3 py-2.5 text-sm text-charcoal mt-2 mb-2.5" />
+        <select id="new-guest-status" class="w-full rounded-xl bg-cream border border-gold-warm/30 focus:border-royal-600 focus:outline-none px-3 py-2.5 text-sm text-charcoal mb-4">
+          <option value="Confirmed">Confirmed</option>
+          <option value="Pending">Pending</option>
+          <option value="Optional">Optional</option>
+        </select>
+        <div class="flex gap-2">
+          <button onclick="closeModal()" class="flex-1 py-2.5 rounded-xl text-xs font-semibold bg-cream text-stone-600 border border-stone-200">Cancel</button>
+          <button onclick="confirmAddGuest('${group}')" class="flex-1 py-2.5 rounded-xl text-xs font-bold gold-button">Add Guest</button>
+        </div>
+      `);
+      setTimeout(() => document.getElementById('new-guest-name')?.focus(), 50);
+    }
+
+    function confirmAddGuest(group) {
+      const name = document.getElementById('new-guest-name').value.trim();
+      const status = document.getElementById('new-guest-status').value;
+      if (!name) return;
+      state.guests[group].push({ id: 'g-' + Date.now(), name, status });
+      saveState('Guest added');
+      renderGuests();
+      closeModal();
+    }
+
+    function openResetConfirm() {
+      openModal(`
+        <h3 class="text-base font-bold text-rose-700 mb-1">Reset Planner?</h3>
+        <p class="text-xs text-stone-600 mb-4 leading-relaxed">This will restore the original timeline, guest list, and clear custom tasks, vault cards, and notes.</p>
+        <div class="flex gap-2">
+          <button onclick="closeModal()" class="flex-1 py-2.5 rounded-xl text-xs font-semibold bg-cream text-stone-600 border border-stone-200">Cancel</button>
+          <button onclick="executeReset()" class="flex-1 py-2.5 rounded-xl text-xs font-bold bg-rose-600 text-white">Reset</button>
+        </div>
+      `);
+    }
+
+    function executeReset() {
+      state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      saveState('Reset to defaults');
+      renderTimeline();
+      renderGuests();
+      renderOutfitOptions();
+      renderCustomVaultCards();
+      document.getElementById('vault-notes').value = '';
+      closeModal();
+    }
+
+    // =========================================================================
+    // 9. INSTALL, DOWNLOAD HTML & JSON BACKUP
+    // =========================================================================
+    function triggerInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.then(() => {
+          deferredInstallPrompt = null;
+        });
+      } else {
+        openModal(`
+          <h3 class="text-base font-bold text-royal-700 mb-2">Save to Phone Home Screen</h3>
+          <div class="space-y-2.5 text-xs text-stone-600 leading-relaxed mb-4">
+            <p><strong class="text-charcoal">Android (Chrome):</strong> Tap the <strong>⋮ menu</strong> → <strong>Add to Home screen</strong>.</p>
+            <p><strong class="text-charcoal">iPhone (Safari):</strong> Tap <strong>Share</strong> (square with arrow) → <strong>Add to Home Screen</strong>.</p>
+          </div>
+          <button onclick="closeModal()" class="w-full py-2.5 rounded-xl text-xs font-bold gold-button">Got It</button>
+        `);
+      }
+    }
+
+    function downloadStandaloneHTML() {
+      try {
+        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'engagement-planner.html';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('Downloaded engagement-planner.html');
+      } catch (e) {
+        showToast('Download failed');
+      }
+    }
+
+    function exportBackupJSON() {
+      try {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = '0701-engagement-backup.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('JSON backup exported');
+      } catch (e) {
+        showToast('Export failed');
+      }
+    }
+
+    function importBackupJSON(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (parsed && Array.isArray(parsed.days) && parsed.guests) {
+            if (!Array.isArray(parsed.customVaultCards)) parsed.customVaultCards = [];
+            state = parsed;
+            saveState('Backup restored');
+            renderTimeline();
+            renderGuests();
+            renderOutfitOptions();
+            renderCustomVaultCards();
+            document.getElementById('vault-notes').value = state.notes || '';
+          } else {
+            showToast('Invalid backup file');
+          }
+        } catch (err) {
+          showToast('Could not read JSON');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    // =========================================================================
+    // 10. NAVIGATION & HELPERS
+    // =========================================================================
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${tabName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        if (btn.dataset.tab === tabName) {
+          btn.classList.remove('text-stone-400');
+          btn.classList.add('text-royal-600');
+        } else {
+          btn.classList.add('text-stone-400');
+          btn.classList.remove('text-royal-600');
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('opacity-0', '-translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', '-translate-y-3');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2000);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    // =========================================================================
+    // 11. BOOT
+    // =========================================================================
+    renderTimeline();
+    renderGuests();
+    renderOutfitOptions();
+    renderEmojiPicker();
+    renderCustomVaultCards();
+    setupNotesPad();
+    updateProgress();
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch((err) => {
+        console.log('SW registration failed:', err);
+      });
+    });
+  }
+</script>
+</body>
+</html>
